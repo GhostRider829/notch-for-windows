@@ -1,0 +1,9 @@
+{
+  "name": "notch",
+  "version": "1.0.0",
+  "description": "Connects Claude Code to the Notch app for Windows: live status, approve and reject buttons, plan usage and a checklist.",
+  "author": {
+    "name": "Eddie Acosta"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "notch-for-windows",
+  "owner": {
+    "name": "Eddie Acosta"
+  },
+  "plugins": [
+    {
+      "name": "notch",
+      "source": "./plugin",
+      "description": "Connects Claude Code to the Notch app for Windows."
+    }
+  ],
+  "description": "The Claude Code side of Notch, a desktop notch for Windows."
+}

@@ -1,0 +1,25 @@
+{
+ "title": "Checkout page",
+ "tasks": [
+  {
+   "text": "Read the cart code",
+   "done": true
+  },
+  {
+   "text": "Write the failing test",
+   "done": true
+  },
+  {
+   "text": "Fix the rounding bug",
+   "done": false
+  },
+  {
+   "text": "Run the tests",
+   "done": false
+  },
+  {
+   "text": "Update the changelog",
+   "done": false
+  }
+ ]
+}
