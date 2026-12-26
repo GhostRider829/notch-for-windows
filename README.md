@@ -6,7 +6,7 @@ A MacBook-style notch at the top of your Windows screen. It shows your music, a 
 
 ![Approving a command from the notch](docs/approval.png)
 
-Free, MIT licensed, no telemetry, no account. Made by Eddie Acosta. It pairs well with [My HQ](https://github.com/GhostRider829/my-hq), but does not need it.
+Free, MIT licensed, no telemetry, no account. Made by Eddie Acosta. It pairs well with [My HQ](https://github.com/GhostRider829/my-hq), but does not need it. Also mine: [Tapglass](https://github.com/GhostRider829/tapglass), your iPhone in a window on Windows (beta).
 
 ## What it does
 
