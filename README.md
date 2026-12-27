@@ -79,3 +79,7 @@ Set `NOTCH_DIR` to use a different folder than `~/.notch`.
 Turn off **Start with Windows**, quit, delete the folder and `~/.notch`, and remove the plugin from Claude Code.
 
 Not affiliated with Anthropic, Apple or Microsoft.
+
+## Made by
+
+[Eddie Acosta](https://github.com/GhostRider829) and [Sergio](https://github.com/sergiomurtinhod-ai).
